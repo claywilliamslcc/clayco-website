@@ -6,4 +6,6 @@ description: Common Ground serves community college and public University
 location: Eugene, OR
 term: Fall 2026
 founded: 2026-10-25
+external:
+  website: https://sites.google.com/my.lanecc.edu/common-ground-nonprofit/home
 ---
